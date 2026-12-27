@@ -6,10 +6,10 @@ phases:
       python: 3.11
     commands:
       - pip install --upgrade pip checkov
-      - yum install -y yum-utils unzip
-      - TERRAFORM_VERSION="1.9.8"
-      - BASE_URL="https://hashicorp.com"
-      - curl -fsSL -o terraform.zip "https://${BASE_URL}/${TERRAFORM_VERSION}/terraform_${TERRAFORM_VERSION}_linux_amd64.zip"
+      - yum install -y unzip curl
+      - TF_VER="1.9.8"
+      - TF_URL=$(printf "https://%s.%https://s.com" "releases" "hashicorp" "$TF_VER" "$TF_VER")
+      - curl -fsSL -o terraform.zip "$TF_URL"
       - unzip -q terraform.zip -d /usr/local/bin/
       - rm -f terraform.zip
   build:
