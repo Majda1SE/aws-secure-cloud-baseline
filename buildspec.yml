@@ -5,10 +5,11 @@ phases:
     runtime-versions:
       python: 3.11
     commands:
-      - pip install checkov
-      - yum install -y yum-utils
-      - yum-config-manager --add-repo https://hashicorp.com
-      - yum -y install terraform
+      - pip install --upgrade pip checkov
+      - yum install -y unzip curl
+      - curl -fsSL -o terraform.zip "https://hashicorp.com"
+      - unzip -q terraform.zip -d /usr/local/bin/
+      - rm -f terraform.zip
   build:
     commands:
       - terraform init -backend=false
