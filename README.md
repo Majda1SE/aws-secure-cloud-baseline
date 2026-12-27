@@ -1,7 +1,7 @@
 # AWS Zero-Trust Security & CodePipeline CI/CD Baseline (Terraform)
 
 ## Overview
-This repository defines an **AWS-native DevSecOps pipeline** and encrypted cloud storage baseline using **Terraform**. Instead of relying on external CI runners, the CI/CD workflow is provisioned inside AWS using **AWS CodePipeline**, **AWS CodeBuild**, and least-privilege **IAM Roles and Inline Policies**.
+This repository defines an AWS-native DevSecOps pipeline and encrypted cloud storage baseline using Terraform. The entire CI/CD workflow runs inside AWS using AWS CodePipeline, AWS CodeBuild, and least-privilege IAM Roles and Inline Policies.
 
 ## Architecture Flow
 1. **Source Stage (AWS CodePipeline):** Detects commits pushed to the `main` branch via AWS CodeStar Connections and stores build artifacts in a private, public-access-blocked S3 bucket.
