@@ -21,7 +21,7 @@ resource "aws_kms_key" "security_key" {
 
 # 2. Private, Encrypted S3 Bucket
 resource "aws_s3_bucket" "secure_data_bucket" {
-  bucket = "majda-enterprise-secure-data-2026"
+  bucket = "mj-enterprise-secure-data-2026"
 }
 
 resource "aws_s3_bucket_public_access_block" "block_public" {
