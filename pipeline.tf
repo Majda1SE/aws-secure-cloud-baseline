@@ -1,5 +1,5 @@
 resource "aws_s3_bucket" "codepipeline_artifacts" {
-  bucket = "majda-codepipeline-artifacts-2026"
+  bucket = "mj-codepipeline-artifacts-2026"
 }
 
 resource "aws_s3_bucket_public_access_block" "artifacts_block_public" {
@@ -11,7 +11,7 @@ resource "aws_s3_bucket_public_access_block" "artifacts_block_public" {
 }
 
 resource "aws_iam_role" "codebuild_role" {
-  name = "majda-codebuild-security-role"
+  name = "mj-codebuild-security-role"
 
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
