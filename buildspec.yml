@@ -1,0 +1,16 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.11
+    commands:
+      - pip install checkov
+      - yum install -y yum-utils
+      - yum-config-manager --add-repo https://hashicorp.com
+      - yum -y install terraform
+  build:
+    commands:
+      - terraform init -backend=false
+      - terraform validate
+      - checkov -d . --framework terraform
