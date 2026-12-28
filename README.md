@@ -1,4 +1,4 @@
-# AWS DevSecOps Security & Encrypted Storage Baseline (Terraform)
+# AWS DevSecOps & Encrypted Storage Baseline (Terraform)
 
 ## Overview
 This repository defines an AWS-native DevSecOps pipeline and encrypted cloud storage baseline using Terraform. The entire CI/CD workflow runs inside AWS using AWS CodePipeline, AWS CodeBuild, and least-privilege IAM Roles and Inline Policies.
